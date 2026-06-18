@@ -1,0 +1,69 @@
+$Proxima-lt: "Proxima Nova Lt", sans-serif
+$Proxima-bl: "Proxima Nova Bl", sans-serif
+$Proxima-rg: "Proxima Nova Rg", sans-serif
+$Proxima: "Proxima Nova", sans-serif
+$Proxima-exbold: "Proxima Nova ExBold", sans-serif
+$Monument: "Monument Extended", sans-serif
+$MBF: "MBF Moonlander", sans-serif
+$Rothek: "Rothek", sans-serif
+
+:root
+  --header-height: 80px
+
+.main
+  margin-top: calc(-1 * var(--header-height))
+  min-height: calc(100vh + var(--header-height))
+  padding: 3px
+  box-sizing: border-box
+
+  .hero-flex
+    display: flex
+    flex-direction: column
+    width: 100vw
+    max-width: none
+    position: relative
+    margin-left: calc(-50vw + 50%)
+    margin-right: calc(-50vw + 50%)
+
+    &::before
+      content: ""
+      position: absolute
+      inset: 0
+      width: calc(100% - 200px)
+      max-width: 1400px
+      margin: 0 auto
+      pointer-events: none
+      z-index: -1
+
+    .welcome-main
+      position: relative
+
+      .video-bg
+        position: absolute
+        inset: 0
+        width: 100vw
+        height: 100%
+        left: 50%
+        transform: translateX(-50%)
+        overflow: hidden
+
+        video
+          width: 100%
+          height: 100%
+          object-fit: cover
+
+    .statistics-block
+      flex: 0 0 auto
+      width: 100%
+
+    .row-main
+      width: 100%
+      display: flex
+      align-items: center
+      justify-content: space-between
+      padding: 70px 100px
+      gap: 5rem
+
+@media (max-width: 1650px)
+  .row-main
+    flex-direction: column

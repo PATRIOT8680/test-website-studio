@@ -1,0 +1,122 @@
+$Rothek: "Rothek", sans-serif
+$MBF: "MBF Moonlander", sans-serif
+
+.footer
+  width: 100%
+  display: flex
+  flex-direction: row
+  align-items: flex-end
+  justify-content: space-between
+  gap: 3rem
+  padding: 85px 100px 10px 100px
+  user-select: none
+
+  .left-elmnts
+    display: flex
+    flex-direction: column
+    align-items: flex-start
+    gap: 1.3rem
+
+    .name-studio
+      text-transform: uppercase
+      font-family: $MBF
+      font-size: 1.5rem
+
+    .creator
+      font-family: $Rothek
+      font-size: .9rem
+      font-weight: 600
+      text-transform: uppercase
+
+    .author
+      font-family: $Rothek
+      font-weight: 600
+      font-size: .7rem
+      opacity: .5
+
+  .right-elmnts
+    display: flex
+    flex-direction: column
+    align-items: flex-end
+    gap: 1.3rem
+
+    .list-links
+      display: flex
+      flex-direction: column
+      align-items: flex-end
+      gap: .7rem
+
+      .link-to-page
+        font-family: $Rothek
+        font-weight: 600
+        text-transform: uppercase
+        font-size: .9rem
+        cursor: pointer
+        color: #ffffff
+
+        &:hover
+          text-decoration: underline
+          transition: all .3s ease
+
+    .warning-rights
+      font-family: $Rothek
+      font-weight: 600
+      text-transform: uppercase
+      font-size: .7rem
+      opacity: .5
+
+
+@media (max-width: 1200px)
+  .footer
+    padding: 70px 60px 30px
+
+@media (max-width: 992px)
+  .footer
+    padding: 60px 50px 30px
+    gap: 2.5rem
+
+    .name-studio
+      font-size: 1.4rem
+
+@media (max-width: 768px)
+  .footer
+    padding: 50px 40px 30px
+    flex-direction: column
+    align-items: center
+    text-align: center
+    gap: 3rem
+
+    .left-elmnts
+      align-items: center
+
+    .right-elmnts
+      align-items: center
+
+      .list-links
+        align-items: center
+
+      .warning-rights
+        text-align: center
+
+    .name-studio
+      font-size: 1.35rem
+
+@media (max-width: 480px)
+  .footer
+    padding: 45px 20px 25px
+    gap: 2.5rem
+
+    .left-elmnts,
+    .right-elmnts
+      align-items: center
+
+    .name-studio
+      font-size: 1.25rem
+
+    .creator,
+    .link-to-page
+      font-size: 0.85rem
+
+    .author,
+    .warning-rights
+      font-size: 0.65rem

@@ -1,0 +1,18 @@
+.btn-main {
+  width: 100%;
+  font-family: "Rothek", sans-serif;
+  padding: 1.35rem 0;
+  background: #365ff1;
+  text-transform: uppercase;
+  font-weight: 600;
+  font-size: 1rem;
+  border-radius: 0.4rem;
+  transition: all 0.3s ease;
+  user-select: none;
+}
+.btn-main:hover {
+  transition: all 0.3s ease;
+  box-shadow: 0 0 0 8px rgba(54, 95, 241, 0.2);
+}
+
+/*# sourceMappingURL=Button.css.map */

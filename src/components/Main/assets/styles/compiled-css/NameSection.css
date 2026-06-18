@@ -1,0 +1,32 @@
+.name-section {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  user-select: none;
+}
+.name-section:hover .bg-rectangle {
+  top: 0.95rem;
+  left: 2.9rem;
+  transition: all 0.3s ease;
+}
+.name-section .text {
+  font-family: "Rothek", sans-serif;
+  font-weight: 600;
+  font-size: 1.65rem;
+  text-transform: uppercase;
+  white-space: nowrap;
+  cursor: default;
+  z-index: 1;
+}
+.name-section .bg-rectangle {
+  position: absolute;
+  width: 17rem;
+  height: 1.7rem;
+  left: 2.6rem;
+  top: 0.7rem;
+  background: rgba(81, 130, 255, 0.75);
+  border-radius: 0.13rem;
+  transition: all 0.3s ease;
+}
+
+/*# sourceMappingURL=NameSection.css.map */

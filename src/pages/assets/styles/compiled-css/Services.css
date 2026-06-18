@@ -1,0 +1,28 @@
+.services-page {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+  justify-items: center;
+  gap: 3rem;
+  width: 100%;
+  max-width: 100%;
+  padding: 0;
+  margin: 0;
+  margin-top: 3rem;
+  animation: fadeInServicesPage 1s ease;
+}
+
+@media (max-width: 625px) {
+  .services-page {
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  }
+}
+@keyframes fadeInServicesPage {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/*# sourceMappingURL=Services.css.map */

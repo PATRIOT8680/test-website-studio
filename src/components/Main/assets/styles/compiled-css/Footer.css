@@ -1,0 +1,126 @@
+.footer {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 3rem;
+  padding: 85px 100px 10px 100px;
+  user-select: none;
+}
+.footer .left-elmnts {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.3rem;
+}
+.footer .left-elmnts .name-studio {
+  text-transform: uppercase;
+  font-family: "MBF Moonlander", sans-serif;
+  font-size: 1.5rem;
+}
+.footer .left-elmnts .creator {
+  font-family: "Rothek", sans-serif;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+.footer .left-elmnts .author {
+  font-family: "Rothek", sans-serif;
+  font-weight: 600;
+  font-size: 0.7rem;
+  opacity: 0.5;
+}
+.footer .right-elmnts {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 1.3rem;
+}
+.footer .right-elmnts .list-links {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.7rem;
+}
+.footer .right-elmnts .list-links .link-to-page {
+  font-family: "Rothek", sans-serif;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  cursor: pointer;
+  color: #ffffff;
+}
+.footer .right-elmnts .list-links .link-to-page:hover {
+  text-decoration: underline;
+  transition: all 0.3s ease;
+}
+.footer .right-elmnts .warning-rights {
+  font-family: "Rothek", sans-serif;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.7rem;
+  opacity: 0.5;
+}
+
+@media (max-width: 1200px) {
+  .footer {
+    padding: 70px 60px 30px;
+  }
+}
+@media (max-width: 992px) {
+  .footer {
+    padding: 60px 50px 30px;
+    gap: 2.5rem;
+  }
+  .footer .name-studio {
+    font-size: 1.4rem;
+  }
+}
+@media (max-width: 768px) {
+  .footer {
+    padding: 50px 40px 30px;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 3rem;
+  }
+  .footer .left-elmnts {
+    align-items: center;
+  }
+  .footer .right-elmnts {
+    align-items: center;
+  }
+  .footer .right-elmnts .list-links {
+    align-items: center;
+  }
+  .footer .right-elmnts .warning-rights {
+    text-align: center;
+  }
+  .footer .name-studio {
+    font-size: 1.35rem;
+  }
+}
+@media (max-width: 480px) {
+  .footer {
+    padding: 45px 20px 25px;
+    gap: 2.5rem;
+  }
+  .footer .left-elmnts,
+  .footer .right-elmnts {
+    align-items: center;
+  }
+  .footer .name-studio {
+    font-size: 1.25rem;
+  }
+  .footer .creator,
+  .footer .link-to-page {
+    font-size: 0.85rem;
+  }
+  .footer .author,
+  .footer .warning-rights {
+    font-size: 0.65rem;
+  }
+}
+
+/*# sourceMappingURL=Footer.css.map */

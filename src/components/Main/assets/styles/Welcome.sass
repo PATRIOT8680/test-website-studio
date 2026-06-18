@@ -1,0 +1,222 @@
+$Acherus: "Acherus Feral", sans-serif
+$Rothek: "Rothek", sans-serif
+$Montserrat: "Montserrat", sans-serif
+
+.welcome-main
+  position: relative
+  min-height: 100vh
+  width: 100%
+
+  .video-bg
+    position: absolute
+    inset: 0
+    width: 100vw
+    height: 100%
+    left: 50%
+    transform: translateX(-50%)
+    margin-left: calc(50% - 50vw)
+    margin-right: calc(50% - 50vw)
+    overflow: hidden
+    z-index: -1
+
+    .bg-gradient
+      inset: 0
+      position: absolute
+      z-index: 1
+      top: 0
+      left: 0
+      width: 100%
+      height: 100%
+      object-fit: cover
+      background: linear-gradient(90deg, #131a2d 0%, rgba(19, 26, 45, 0.9) 52.33%, rgba(19, 26, 45, 0.7) 76.16%, rgba(19, 26, 45, 0.3) 100%)
+
+    video
+      position: absolute
+      inset: 0
+      width: 100%
+      height: 100%
+      object-fit: cover
+      z-index: 0
+      pointer-events: none
+      user-select: none
+      touch-action: none
+
+  .info-main-section
+    position: relative
+    display: flex
+    flex-direction: column
+    align-items: flex-start
+    animation: fadeInWelcomePage .6s ease
+    padding-left: 100px
+    padding-right: 100px
+    gap: 3rem
+    margin-top: 12rem
+    width: 62rem
+    user-select: none
+
+    .subtitle
+      font-family: $Rothek
+      font-weight: 600
+      text-transform: uppercase
+      font-size: 1.7rem
+      background: linear-gradient(90deg, #6993ff 0%, #2ec0fe 43.01%, #0be2ff 100%)
+      background-clip: text
+      -webkit-background-clip: text
+      -webkit-text-fill-color: transparent
+
+    .title
+      font-family: $Rothek
+      font-weight: 600
+      text-transform: uppercase
+      font-size: 4.5rem
+
+    .description-studio
+      font-family: $Montserrat
+      font-weight: 400
+      font-size: 1.3rem
+      color: rgba(235, 247, 255, 0.75)
+      line-height: 160%
+
+    .btns-main-section
+      display: flex
+      align-items: center
+      gap: 1rem
+      height: 4.3rem
+
+      .place-order
+        font-family: $Rothek
+        font-weight: 600
+        text-transform: uppercase
+        font-size: .95rem
+        background: #365ff1
+        height: 100%
+        padding: 0 3.5rem
+        border-radius: .4rem
+        transition: all .3s ease
+
+        &:hover
+          transition: all .3s ease
+          box-shadow: 0 0 45px 2px rgba(54, 95, 241, 0.6)
+
+      .link-discord
+        width: 4.3rem
+        height: 100%
+        background: #1e293f
+        display: flex
+        align-items: center
+        justify-content: center
+        border-radius: .4rem
+        border: 1px solid rgba(255, 255, 255, 0.08)
+        transition: all .3s ease
+
+        &:hover
+          transition: all .3s ease
+          border-color: #000000
+          background: #ffffff
+
+          svg
+            path
+              fill-opacity: 1
+              fill: #365ff1
+              transition: all .3s ease
+
+        svg
+          width: 1.5rem
+
+          path
+            transition: all .3s ease
+
+@media (max-width: 1200px)
+  .welcome-main .info-main-section
+    width: 100%
+    max-width: 55rem
+    padding-left: 80px
+    padding-right: 80px
+    margin-top: 10rem
+
+    .title
+      font-size: 4rem
+
+@media (max-width: 992px)
+  .welcome-main .info-main-section
+    padding-left: 60px
+    padding-right: 60px
+    margin-top: 9rem
+    gap: 2.5rem
+
+    .title
+      font-size: 3.6rem
+
+    .subtitle
+      font-size: 1.55rem
+
+    .description-studio
+      font-size: 1.2rem
+
+@media (max-width: 768px)
+  .welcome-main .info-main-section
+    padding-left: 40px
+    padding-right: 40px
+    margin-top: 8rem
+    gap: 2rem
+    width: 100%
+
+    .title
+      font-size: 3.1rem
+
+    .subtitle
+      font-size: 1.4rem
+
+    .description-studio
+      font-size: 1.15rem
+
+    .btns-main-section
+      height: auto
+      flex-direction: column
+      align-items: flex-start
+      gap: 1rem
+
+      .place-order
+        padding: 0 3rem
+        height: 3.8rem
+        font-size: 0.92rem
+        width: fit-content
+
+      .link-discord
+        width: 3.8rem
+        height: 3.8rem
+
+@media (max-width: 480px)
+  .welcome-main .info-main-section
+    padding-left: 20px
+    padding-right: 20px
+    margin-top: 7rem
+    gap: 1.8rem
+
+    .title
+      font-size: 2.6rem
+
+    .subtitle
+      font-size: 1.25rem
+
+    .description-studio
+      font-size: 1.05rem
+      line-height: 155%
+
+    .btns-main-section
+      .place-order
+        padding: 0 2.8rem
+        height: 3.6rem
+        font-size: 0.9rem
+
+      .link-discord
+        width: 3.6rem
+        height: 3.6rem
+
+@keyframes fadeInWelcomePage
+  from
+    left: -30rem
+    opacity: 0
+  to
+    left: 0
+    opacity: 1

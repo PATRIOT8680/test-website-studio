@@ -1,0 +1,15 @@
+.container {
+  padding: 30px 100px;
+}
+
+.containers-page.auth-mode {
+  height: 100vh;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.container:has(.auth-mode) {
+  padding: 0 !important;
+}
+
+/*# sourceMappingURL=App.css.map */

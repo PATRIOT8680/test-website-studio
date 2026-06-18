@@ -1,0 +1,139 @@
+$Montserrat: "Montserrat", sans-serif
+$Rothek: "Rothek", sans-serif
+
+.useful-info
+  display: flex
+  flex-direction: column
+  align-items: flex-start
+  gap: 1.5rem
+
+  .list-useful
+    display: flex
+    flex-direction: column
+    gap: 1.7rem
+
+    .item-useful
+      display: flex
+      flex-direction: row
+      align-items: center
+      background: rgba(30, 41, 63, 0.4)
+      box-sizing: border-box
+      border-radius: .6rem
+      border: 1px solid rgba(255, 255, 255, 0.1)
+      padding: 0 3rem 0 1.2rem
+      user-select: none
+      height: 9rem
+      gap: 1.2rem
+
+      .avatar
+        width: 6rem
+
+      .text-block
+        display: flex
+        flex-direction: column
+        align-items: flex-start
+        gap: .5rem
+
+        .title
+          font-family: $Rothek
+          text-transform: uppercase
+          font-weight: 600
+          font-size: 1.25rem
+
+        .subtitle
+          font-family: $Montserrat
+          font-weight: 400
+          font-size: .9rem
+          line-height: 150%
+          opacity: .75
+          width: 95%
+
+      .btn-to-link
+        padding: 1.5rem 1rem
+        background: #5182ff
+        border-radius: .3rem
+        transition: all .3s ease
+
+        img
+          width: .7rem
+          max-width: none
+
+        &:hover
+          box-shadow: 0 0 30px 0 rgba(81, 130, 255, 0.3)
+          transition: all .3s ease
+
+@media (max-width: 1200px)
+  .useful-info
+    .list-useful .item-useful
+      padding: 0 2.5rem 0 1.1rem
+      height: 8.5rem
+
+      .avatar
+        width: 5.5rem
+
+      .text-block
+        .title
+          font-size: 1.2rem
+
+@media (max-width: 992px)
+  .useful-info
+    .list-useful .item-useful
+      padding: 0 2rem 0 1rem
+      height: 8rem
+      gap: 1rem
+
+      .avatar
+        width: 5rem
+
+      .text-block
+        .title
+          font-size: 1.15rem
+
+        .subtitle
+          font-size: 0.88rem
+
+@media (max-width: 768px)
+  .useful-info
+    .list-useful .item-useful
+      padding: 0 1.8rem 0 1rem
+      height: 7.5rem
+      gap: 1rem
+
+      .avatar
+        width: 4.6rem
+
+      .text-block
+        .title
+          font-size: 1.1rem
+
+        .subtitle
+          font-size: 0.85rem
+
+      .btn-to-link
+        padding: 1.2rem 0.9rem
+
+@media (max-width: 700px)
+  .useful-info
+    align-items: center
+
+    .list-useful .item-useful
+      flex-direction: column
+      align-items: flex-start
+      height: auto
+      min-height: 7rem
+      padding: 1.5rem
+      gap: 1.2rem
+
+      .avatar
+        width: 5rem
+
+      .text-block
+        width: 100%
+
+        .subtitle
+          width: 100%
+
+      .btn-to-link
+        width: 100%
+        text-align: center
+        padding: 1rem

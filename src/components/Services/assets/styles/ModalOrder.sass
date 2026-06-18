@@ -1,0 +1,187 @@
+$Montserrat: "Montserrat", sans-serif
+$Rothek: "Rothek", sans-serif
+
+.modal-order
+  position: fixed
+  top: 50%
+  left: 50%
+  transform: translate(-50%, -50%)
+  background: #1a2544
+  border: 1px solid rgba(255, 255, 255, 0.1)
+  box-shadow: 0 0 250px 34px #374382
+  border-radius: 0.75rem
+  box-sizing: border-box
+  padding: 1.85rem
+  width: 35rem
+  z-index: 100
+  display: flex
+  flex-direction: column
+  align-items: flex-start
+  animation: fadeInModalOrder .4s ease
+  gap: 1.2rem
+
+  .header-modal
+    width: 100%
+    display: flex
+    justify-content: space-between
+    align-items: center
+
+    .title
+      font-family: $Rothek
+      font-weight: 600
+      font-size: 1.3rem
+      text-transform: uppercase
+      user-select: none
+
+    .close-btn
+      width: 1.9rem
+      height: 1.9rem
+      border: 1px solid rgba(255, 255, 255, 0.3)
+      border-radius: .2rem
+      display: flex
+      align-items: center
+      justify-content: center
+      font-family: $Rothek
+      font-weight: 600
+      font-size: .9rem
+      color: rgba(255, 255, 255, 0.3)
+      user-select: none
+      transition: all .3s ease
+      cursor: pointer
+
+      &:hover
+        transition: all .3s ease
+        border-color: #ffffff
+        background: #ffffff
+        color: #000000
+
+  .select-section
+    position: relative
+    width: 100%
+
+    .selected-service
+      position: relative
+      width: 100%
+      display: flex
+      align-items: center
+      justify-content: space-between
+      backdrop-filter: blur(4px)
+      background: rgba(255, 255, 255, 0.07)
+      border: 1px solid rgba(255, 255, 255, 0.1)
+      border-radius: .3rem
+      box-sizing: border-box
+      padding: 1.2rem
+      transition: all .3s ease
+      cursor: pointer
+      z-index: 101
+
+      .name
+        font-family: $Montserrat
+        font-weight: 400
+        font-size: .85rem
+        user-select: none
+
+      .arrow
+        opacity: .8
+        width: .9rem
+        transition: all .3s ease
+
+        &.opened
+          transform: rotate(180deg)
+          transition: all .3s ease
+
+      &:hover
+        transition: all .3s ease
+        border-color: rgba(255, 255, 255, 0.2)
+        background: rgba(255, 255, 255, 0.1)
+
+    .list-services
+      position: absolute
+      display: flex
+      flex-direction: column
+      align-items: flex-start
+      gap: .5rem
+      top: 4rem
+      width: 100%
+      z-index: 99
+
+      .item-service
+        width: 100%
+        background: rgba(255, 255, 255, 0.03)
+        border: 1px solid rgba(255, 255, 255, 0.1)
+        border-radius: .3rem
+        backdrop-filter: blur(5px)
+        padding: .5rem .7rem
+        font-family: $Montserrat
+        font-weight: 400
+        font-size: .7rem
+        user-select: none
+        cursor: pointer
+        transition: all .3s ease
+        animation: fadeInItemService .6s ease
+
+        &:hover
+          transition: all .3s ease
+          background: rgba(255, 255, 255, 0.1)
+          border: 1px solid rgba(255, 255, 255, 0.2)
+
+  .description-order
+    resize: none
+    width: 100%
+    outline: none
+    box-sizing: border-box
+    padding: 1rem
+    border: 1px solid
+    background: rgba(255, 255, 255, 0.03)
+    border: 1px solid rgba(255, 255, 255, 0.1)
+    border-radius: .3rem
+    font-family: $Montserrat
+    font-weight: 400
+    font-size: .82rem
+    line-height: 150%
+
+    &::placeholder
+      color: rgba(255, 255, 255, 0.3)
+
+  .social-links
+    display: flex
+    flex-direction: row
+    align-items: center
+    gap: .8rem
+
+  .btn-order
+    width: 100%
+    padding: 1.2rem 0
+    background: #365ff1
+    border-radius: .3rem
+    font-family: $Rothek
+    font-weight: 600
+    text-transform: uppercase
+    font-size: .9rem
+    transition: all .3s ease
+
+    &:hover
+      transition: all .3s ease
+      box-shadow: 0 0 0 8px rgba(54, 95, 241, 0.2)
+
+@media (max-width: 620px)
+  .modal-order
+    width: 23rem
+
+    .social-links
+      flex-direction: column
+
+@keyframes fadeInItemService
+  from
+    opacity: 0
+    transform: translateY(-3rem)
+  to
+    opacity: 1
+    transform: translateY(0)
+
+
+@keyframes fadeInModalOrder
+  from
+    opacity: 0
+  to
+    opacity: 1

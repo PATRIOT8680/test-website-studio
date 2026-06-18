@@ -1,0 +1,138 @@
+.useful-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.5rem;
+}
+.useful-info .list-useful {
+  display: flex;
+  flex-direction: column;
+  gap: 1.7rem;
+}
+.useful-info .list-useful .item-useful {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  background: rgba(30, 41, 63, 0.4);
+  box-sizing: border-box;
+  border-radius: 0.6rem;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 0 3rem 0 1.2rem;
+  user-select: none;
+  height: 9rem;
+  gap: 1.2rem;
+}
+.useful-info .list-useful .item-useful .avatar {
+  width: 6rem;
+}
+.useful-info .list-useful .item-useful .text-block {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+.useful-info .list-useful .item-useful .text-block .title {
+  font-family: "Rothek", sans-serif;
+  text-transform: uppercase;
+  font-weight: 600;
+  font-size: 1.25rem;
+}
+.useful-info .list-useful .item-useful .text-block .subtitle {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 400;
+  font-size: 0.9rem;
+  line-height: 150%;
+  opacity: 0.75;
+  width: 95%;
+}
+.useful-info .list-useful .item-useful .btn-to-link {
+  padding: 1.5rem 1rem;
+  background: #5182ff;
+  border-radius: 0.3rem;
+  transition: all 0.3s ease;
+}
+.useful-info .list-useful .item-useful .btn-to-link img {
+  width: 0.7rem;
+  max-width: none;
+}
+.useful-info .list-useful .item-useful .btn-to-link:hover {
+  box-shadow: 0 0 30px 0 rgba(81, 130, 255, 0.3);
+  transition: all 0.3s ease;
+}
+
+@media (max-width: 1200px) {
+  .useful-info .list-useful .item-useful {
+    padding: 0 2.5rem 0 1.1rem;
+    height: 8.5rem;
+  }
+  .useful-info .list-useful .item-useful .avatar {
+    width: 5.5rem;
+  }
+  .useful-info .list-useful .item-useful .text-block .title {
+    font-size: 1.2rem;
+  }
+}
+@media (max-width: 992px) {
+  .useful-info .list-useful .item-useful {
+    padding: 0 2rem 0 1rem;
+    height: 8rem;
+    gap: 1rem;
+  }
+  .useful-info .list-useful .item-useful .avatar {
+    width: 5rem;
+  }
+  .useful-info .list-useful .item-useful .text-block .title {
+    font-size: 1.15rem;
+  }
+  .useful-info .list-useful .item-useful .text-block .subtitle {
+    font-size: 0.88rem;
+  }
+}
+@media (max-width: 768px) {
+  .useful-info .list-useful .item-useful {
+    padding: 0 1.8rem 0 1rem;
+    height: 7.5rem;
+    gap: 1rem;
+  }
+  .useful-info .list-useful .item-useful .avatar {
+    width: 4.6rem;
+  }
+  .useful-info .list-useful .item-useful .text-block .title {
+    font-size: 1.1rem;
+  }
+  .useful-info .list-useful .item-useful .text-block .subtitle {
+    font-size: 0.85rem;
+  }
+  .useful-info .list-useful .item-useful .btn-to-link {
+    padding: 1.2rem 0.9rem;
+  }
+}
+@media (max-width: 700px) {
+  .useful-info {
+    align-items: center;
+  }
+  .useful-info .list-useful .item-useful {
+    flex-direction: column;
+    align-items: flex-start;
+    height: auto;
+    min-height: 7rem;
+    padding: 1.5rem;
+    gap: 1.2rem;
+  }
+  .useful-info .list-useful .item-useful .avatar {
+    width: 5rem;
+  }
+  .useful-info .list-useful .item-useful .text-block {
+    width: 100%;
+  }
+  .useful-info .list-useful .item-useful .text-block .subtitle {
+    width: 100%;
+  }
+  .useful-info .list-useful .item-useful .btn-to-link {
+    width: 100%;
+    text-align: center;
+    padding: 1rem;
+  }
+}
+
+/*# sourceMappingURL=UsefulInfo.css.map */

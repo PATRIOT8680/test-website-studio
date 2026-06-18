@@ -1,0 +1,32 @@
+$Rothek: "Rothek", sans-serif
+
+.name-section
+  position: relative
+  display: flex
+  align-items: flex-start
+  user-select: none
+
+  &:hover
+    .bg-rectangle
+      top: .95rem
+      left: 2.9rem
+      transition: all .3s ease
+
+  .text
+    font-family: $Rothek
+    font-weight: 600
+    font-size: 1.65rem
+    text-transform: uppercase
+    white-space: nowrap
+    cursor: default
+    z-index: 1
+
+  .bg-rectangle
+    position: absolute
+    width: 17rem
+    height: 1.7rem
+    left: 2.6rem
+    top: .7rem
+    background: rgba(81, 130, 255, 0.75)
+    border-radius: .13rem
+    transition: all .3s ease

@@ -1,0 +1,112 @@
+$Acherus: "Acherus Feral", sans-serif
+$Rothek: "Rothek", sans-serif
+
+.header
+  display: flex
+  flex-direction: row
+  width: 100%
+  position: relative
+  justify-content: space-between
+  animation: fadeInHeader .7s ease
+  align-items: center
+  z-index: 5
+
+  .logo
+    width: 3.85rem
+    user-select: none
+
+  .nav-list
+    display: flex
+    flex-direction: row
+    align-items: center
+    gap: 3rem
+
+    a
+      font-family: $Acherus
+      text-transform: uppercase
+      font-weight: 700
+      font-size: .9rem
+      text-decoration: none
+      color: rgba(235, 247, 255, 0.6)
+      transition: all .3s ease
+      user-select: none
+
+      &:hover
+        transition: all .3s ease
+        color: #ebf7ff
+
+      span
+        display: flex
+        align-items: center
+        flex-direction: column
+        position: relative
+        transition: all .3s ease
+        color: #ffffff
+
+        hr
+          position: absolute
+          width: 100%
+          height: .15rem
+          border: none
+          background: #5182ff
+          margin-top: 1.55rem
+          animation: fadeInLineHeader .55s ease
+
+  .btn-sign_up
+    font-family: $Rothek
+    font-weight: 600
+    font-size: .9rem
+    border: none
+    padding: .9rem 1.5rem
+    border-radius: .35rem
+    background: #365ff1
+    color: #ffffff
+    transition: all .3s ease
+    user-select: none
+    cursor: pointer
+
+    &:hover
+      transition: all .3s ease
+      box-shadow: 0 0 0 6px rgba(54, 95, 241, 0.5)
+
+  .burger-menu-block
+    display: none
+    align-items: center
+    justify-content: center
+    width: 2.5rem
+    height: 2.5rem
+    border: 1px solid rgba(255, 255, 255, 0.3)
+    background: rgba(255, 255, 255, 0.05)
+    border-radius: .3rem
+
+    &:hover
+      background: rgba(255, 255, 255, 0.1)
+
+    img
+      width: 1rem
+      opacity: .9
+
+@media (max-width: 730px)
+  .header
+    .nav-list
+      display: none
+
+    .btn-sign_up
+      display: none
+
+    .burger-menu-block
+      display: flex
+
+@keyframes fadeInLineHeader
+  from
+    width: 0%
+  to
+    width: 100%
+
+@keyframes fadeInHeader
+  from
+    opacity: 0
+    top: -7rem
+  to
+    opacity: 1
+    top: 0

@@ -1,0 +1,122 @@
+.social-media {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  user-select: none;
+  gap: 1.5rem;
+}
+.social-media .blocks-smedia {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  width: 100%;
+  gap: 1.7rem;
+}
+.social-media .blocks-smedia .social {
+  position: relative;
+  width: 23.5rem;
+  height: 9rem;
+  overflow: hidden;
+  border-radius: 0.6rem;
+}
+.social-media .blocks-smedia .social:hover .bg-social {
+  opacity: 1;
+  transition: opacity 0.4s ease;
+}
+.social-media .blocks-smedia .social.discord .bg-social {
+  background: rgb(88, 101, 242);
+}
+.social-media .blocks-smedia .social.vk .bg-social {
+  background: rgb(0, 119, 255);
+}
+.social-media .blocks-smedia .social.telegram .bg-social {
+  background: rgb(0, 119, 255);
+}
+.social-media .blocks-smedia .social.boosty .bg-social {
+  background: rgb(241, 94, 31);
+}
+.social-media .blocks-smedia .social .bg-social {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  inset: 0;
+  z-index: 1;
+  opacity: 0.79;
+  transition: opacity 0.4s ease;
+}
+.social-media .blocks-smedia .social .bg-img {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  height: 100%;
+  transform: translate(-50%, -50%);
+  object-fit: cover;
+  object-position: center;
+  z-index: 0;
+}
+.social-media .blocks-smedia .social .svg-social {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+  width: 11rem;
+}
+
+@media (max-width: 1200px) {
+  .social-media {
+    width: 100%;
+  }
+  .social-media .blocks-smedia {
+    gap: 1.5rem;
+  }
+  .social-media .blocks-smedia .social {
+    width: 100%;
+    height: 8.5rem;
+  }
+  .social-media .blocks-smedia .social .svg-social {
+    width: 10rem;
+  }
+}
+@media (max-width: 992px) {
+  .social-media .blocks-smedia {
+    gap: 1.4rem;
+  }
+  .social-media .blocks-smedia .social {
+    height: 8rem;
+  }
+  .social-media .blocks-smedia .social .svg-social {
+    width: 9.5rem;
+  }
+}
+@media (max-width: 768px) {
+  .social-media .blocks-smedia {
+    gap: 1.3rem;
+  }
+  .social-media .blocks-smedia .social {
+    width: 100%;
+    height: 7.2rem;
+  }
+  .social-media .blocks-smedia .social .svg-social {
+    width: 8.5rem;
+  }
+}
+@media (max-width: 570px) {
+  .social-media {
+    align-items: center;
+  }
+  .social-media .blocks-smedia {
+    grid-template-columns: 1fr;
+    gap: 1.2rem;
+  }
+  .social-media .blocks-smedia .social {
+    width: 100%;
+    max-width: 320px;
+    height: 6.8rem;
+  }
+  .social-media .blocks-smedia .social .svg-social {
+    width: 7.8rem;
+  }
+}
+
+/*# sourceMappingURL=SocialMedia.css.map */

@@ -1,0 +1,66 @@
+$Monument: "Monument Extended", sans-serif
+$Rothek: "Rothek", sans-serif
+
+.statistics-block
+  position: relative
+  user-select: none
+  width: 100%
+
+  svg
+    display: block
+    width: 100%
+    //transform: scaleY(0.8)
+    transform-origin: top
+    z-index: 0
+
+  .info-stat
+    position: absolute
+    top: 50%
+    transform: translateY(-50%)
+    padding: 0 100px
+    width: 100%
+    z-index: 1
+    display: flex
+    flex-direction: row
+    align-items: center
+    justify-content: space-between
+
+    .text-column
+      display: flex
+      flex-direction: column
+      align-items: center
+      gap: 1rem
+      text-transform: uppercase
+      font-family: $Rothek
+      font-weight: 600
+
+      .title
+        font-size: 3.5rem
+
+      .subtitle
+        font-size: 1.7rem
+
+
+@media (max-width: 1340px)
+  .statistics-block
+    .info-stat
+      .text-column
+        .title
+          font-size: 3rem
+
+        .subtitle
+          font-size: 1.4rem
+
+@media (max-width: 1220px)
+  .statistics-block
+    .info-stat
+      .text-column
+        .title
+          font-size: 2rem
+
+        .subtitle
+          font-size: .9rem
+
+@media (max-width: 830px)
+  .statistics-block
+    display: none

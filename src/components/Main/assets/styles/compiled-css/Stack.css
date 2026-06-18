@@ -1,0 +1,227 @@
+.stack-section {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 3rem;
+  padding: 70px 100px;
+  user-select: none;
+}
+.stack-section .list-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  width: 100%;
+  gap: 5rem;
+}
+.stack-section .list-cards .card-stack {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  background: rgba(30, 41, 63, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 0.63rem;
+  box-sizing: border-box;
+  overflow: hidden;
+  padding: 2rem 2.2rem;
+  position: relative;
+  transform: translateY(0);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  gap: 1.5rem;
+}
+.stack-section .list-cards .card-stack:hover {
+  background: #1e293f;
+  transition: all 0.3s ease;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 19px 4.5rem 0 rgba(35, 49, 77, 0.7);
+  transform: translateY(-0.5rem);
+}
+.stack-section .list-cards .card-stack:hover .description {
+  color: #ffffff;
+  transition: all 0.3s ease;
+}
+.stack-section .list-cards .card-stack .blur-hovered {
+  position: absolute;
+  top: -2.8rem;
+  right: -1.7rem;
+  width: 8.5rem;
+  filter: blur(4rem);
+  animation: fadeInBlurCardStack 0.3s ease;
+  z-index: 0;
+}
+.stack-section .list-cards .card-stack .header-stack {
+  display: flex;
+  flex-direction: row;
+  gap: 2rem;
+  align-items: center;
+}
+.stack-section .list-cards .card-stack .header-stack .icon-block {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+.stack-section .list-cards .card-stack .header-stack .icon-block img {
+  width: 3.9rem;
+  position: relative;
+}
+.stack-section .list-cards .card-stack .header-stack .icon-block .shadow-bg {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  filter: blur(35px);
+  width: 2.3rem;
+  height: 2.3rem;
+  border-radius: 100%;
+}
+.stack-section .list-cards .card-stack .header-stack #react .shadow-bg {
+  background: #14aaff;
+}
+.stack-section .list-cards .card-stack .header-stack #ts .shadow-bg {
+  background: #0288D1;
+}
+.stack-section .list-cards .card-stack .header-stack #js .shadow-bg {
+  background: #FFCA28;
+}
+.stack-section .list-cards .card-stack .header-stack #html img {
+  width: 3.5rem;
+}
+.stack-section .list-cards .card-stack .header-stack #html .shadow-bg {
+  background: #F73106;
+}
+.stack-section .list-cards .card-stack .header-stack #sass .shadow-bg {
+  background: #F70688;
+}
+.stack-section .list-cards .card-stack .header-stack #css img {
+  width: 3.5rem;
+}
+.stack-section .list-cards .card-stack .header-stack #css .shadow-bg {
+  background: #365FF1;
+}
+.stack-section .list-cards .card-stack .header-stack #redux img {
+  width: 3.5rem;
+}
+.stack-section .list-cards .card-stack .header-stack #redux .shadow-bg {
+  background: #BF00FF;
+}
+.stack-section .list-cards .card-stack .header-stack #mysql .shadow-bg {
+  background: #1c91ff;
+}
+.stack-section .list-cards .card-stack .header-stack #nodejs img {
+  width: 3.5rem;
+}
+.stack-section .list-cards .card-stack .header-stack #nodejs .shadow-bg {
+  background: #00FF44;
+}
+.stack-section .list-cards .card-stack .header-stack .text-block {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.3rem;
+}
+.stack-section .list-cards .card-stack .header-stack .text-block .title {
+  font-family: "Rothek", sans-serif;
+  font-weight: 600;
+  font-size: 1.4rem;
+  text-transform: uppercase;
+}
+.stack-section .list-cards .card-stack .header-stack .text-block .subtitle {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 500;
+  font-size: 0.9rem;
+  opacity: 0.6;
+}
+.stack-section .list-cards .card-stack .description {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 400;
+  font-size: 0.95rem;
+  line-height: 177%;
+  color: rgba(255, 255, 255, 0.55);
+  transition: all 0.3s ease;
+}
+
+@media (max-width: 1200px) {
+  .stack-section {
+    padding: 60px 60px;
+  }
+  .stack-section .list-cards {
+    gap: 3.5rem;
+  }
+}
+@media (max-width: 992px) {
+  .stack-section {
+    padding: 50px 50px;
+  }
+  .stack-section .list-cards {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 3rem;
+  }
+  .stack-section .card-stack {
+    padding: 1.8rem 2rem;
+  }
+}
+@media (max-width: 768px) {
+  .stack-section {
+    padding: 45px 30px;
+    gap: 2.5rem;
+  }
+  .stack-section .list-cards {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+  .stack-section .card-stack {
+    padding: 1.8rem 1.8rem;
+  }
+  .stack-section .card-stack .header-stack {
+    gap: 1.5rem;
+  }
+  .stack-section .card-stack .header-stack .icon-block img {
+    width: 3.4rem;
+  }
+  .stack-section .card-stack .header-stack .text-block .title {
+    font-size: 1.25rem;
+  }
+  .stack-section .card-stack .header-stack .text-block .subtitle {
+    font-size: 0.85rem;
+  }
+  .stack-section .card-stack .description {
+    font-size: 0.93rem;
+  }
+}
+@media (max-width: 480px) {
+  .stack-section {
+    padding: 40px 20px;
+  }
+  .stack-section .card-stack {
+    padding: 1.6rem 1.5rem;
+  }
+  .stack-section .card-stack .header-stack {
+    gap: 1.2rem;
+  }
+  .stack-section .card-stack .header-stack .icon-block img {
+    width: 3rem;
+  }
+  .stack-section .card-stack .header-stack .text-block .title {
+    font-size: 1.15rem;
+  }
+  .stack-section .card-stack .description {
+    font-size: 0.9rem;
+    line-height: 1.7;
+  }
+  .stack-section .card-stack .blur-hovered {
+    width: 7rem;
+    top: -2.2rem;
+    right: -1.2rem;
+  }
+}
+@keyframes fadeInBlurCardStack {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/*# sourceMappingURL=Stack.css.map */

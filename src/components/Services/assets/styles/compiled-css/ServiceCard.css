@@ -1,0 +1,134 @@
+.service-card {
+  width: 24.5rem;
+  display: flex;
+  flex-direction: column;
+  user-select: none;
+  gap: 0.5rem;
+}
+.service-card .img-container {
+  width: 100%;
+  height: 10rem;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 0.75rem;
+}
+.service-card .img-container .img-service {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  pointer-events: none;
+  display: block;
+}
+.service-card .block-info {
+  background: rgba(56, 73, 133, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 0.75rem;
+  box-sizing: border-box;
+  padding: 1.3rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
+  flex: 1;
+}
+.service-card .block-info .name {
+  font-family: "Rothek", sans-serif;
+  font-weight: 600;
+  font-size: 1.1rem;
+  text-transform: uppercase;
+}
+.service-card .block-info .description {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 400;
+  font-size: 0.85rem;
+  line-height: 155%;
+  color: rgba(235, 247, 255, 0.8);
+}
+.service-card .block-info .stack-list {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  height: 1.75rem;
+}
+.service-card .block-info .stack-list .item-stack {
+  height: 100%;
+  padding: 0 0.7rem;
+  display: flex;
+  align-items: center;
+  text-transform: uppercase;
+  font-family: "Rothek", sans-serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  border-radius: 0.3rem;
+}
+.service-card .block-info .stack-list .item-stack.react {
+  background: #21a6de;
+}
+.service-card .block-info .stack-list .item-stack.ts {
+  background: #5182ff;
+}
+.service-card .block-info .stack-list .item-stack.sass {
+  background: #f70688;
+}
+.service-card .block-info .stack-list .item-stack.css {
+  background: #365ff1;
+}
+.service-card .block-info .stack-list .item-stack.html {
+  background: #f73106;
+}
+.service-card .block-info .stack-list .item-stack.figma {
+  background: linear-gradient(90deg, #fe2e60 0%, #bd2fe0 46.51%, #1c4698 100%);
+}
+.service-card .block-info .start-price {
+  height: 1.85rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.service-card .block-info .start-price .subtitle {
+  height: 100%;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 500;
+  font-size: 0.8rem;
+  padding: 0 0.7rem;
+  display: flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.07);
+  border-radius: 0.3rem;
+}
+.service-card .block-info .start-price .price {
+  height: 100%;
+  font-family: "Rothek", sans-serif;
+  font-weight: 600;
+  font-size: 0.95rem;
+  padding: 0 0.7rem;
+  display: flex;
+  align-items: center;
+  background: rgba(0, 255, 97, 0.15);
+  color: rgb(0, 255, 97);
+  border-radius: 0.3rem;
+}
+.service-card .block-info .order-btn {
+  width: 100%;
+  padding: 1rem 0;
+  background: #365ff1;
+  border-radius: 0.3rem;
+  font-family: "Rothek", sans-serif;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+}
+.service-card .block-info .order-btn:hover {
+  transition: all 0.3s ease;
+  box-shadow: 0 0 0 8px rgba(54, 95, 241, 0.2);
+}
+
+@media (max-width: 620px) {
+  .service-card {
+    width: 20rem;
+  }
+}
+
+/*# sourceMappingURL=ServiceCard.css.map */
